@@ -45,6 +45,12 @@ public void ShowPromo()
     Advertisement.Show (placementID);
 }
 ```
+3. 만약 Personalized Placement(UnityAds와 IAPPromo를 동일한 PlacementID로 보여주는것)을 하시려면,
+기존에 UnityAds Placement ID로 사용했던 Placement를 동일하게 사용 하면 됩니다.
+즉 ```Advertisement.Show ("video");``` 와 같이 기존에 사용하던 placement id를 그대로 사용하면 됩니다.
+**하지만 Personalized Placement를 하기위해서는 내부 시스템에 등록해야 하여, **
+**반드시 유니티애즈 코리아(unityads.kr@unity3d.com)에 연락해주세요.**
+
 # 5. 대시보드에서 IAPPromo 설정하기
 하기 비디오 가이드를 참고해주세요.
 
@@ -54,3 +60,9 @@ alt="IMAGE ALT TEXT HERE" width="240" height="180" border="10" /></a>
 
 # 6. 참고 가이드 (영문)
 [https://docs.unity3d.com/Manual/IAPPromo.html](https://docs.unity3d.com/Manual/IAPPromo.html)
+
+# 7. 기타 문의 사항(모두 한국어 문의 가능 합니다)
+유니티 공식 서포트 이메일 : support@unity3d.com
+한국 유니티애즈 서포트 이메일 : unityads.kr@unity3d.com
+메일제목에 [IAPPromo]로 태그해주시면 감사하겠습니다.
+
