@@ -14,7 +14,7 @@ builder.AddProduct(product_coins, ProductType.Consumable);
 builder.AddProduct(product_hat, ProductType.NonConsumable);
 builder.AddProduct(product_elite, ProductType.Subscription);
 ```
-IAP Promo를 사용하기 위해서는 에디터에서 IAP Catalog를 JSON 형식으로 expert해야 해서 다음과 같이 코드를 수정해 주세요.
+IAP Promo를 사용하기 위해서는 에디터에서 IAP Catalog를 JSON 형식으로 Export해야 해서 다음과 같이 코드를 수정해 주세요.
 1. 유니티 에디터에서 Window > UnityIAP > IAP Catalog 를 선택 하여 IAP Catalog를 엽니다.
 2. Products정보를 IAP Catalog에 복사 붙여 넣기 합니다.(Name,Product ID,Type,Price)
 2. 기존에 구현한 Purchasing script에서 builder.AddProduct() 코드를 지우거나 주석 처리 합니다.
@@ -27,8 +27,8 @@ IAPConfigurationHelper.PopulateConfigurationBuilder(ref builder, catalog);
 
 UnityPurchasing.Initialize(this, builder);
 ```
-# 3. Product Catalog를 Expert하기
-IAP Catalog 윈도우 에서 App Store Expert > Cloud JSON을 선택하여 Product Catalog를 expert 합니다.
+# 3. Product Catalog를 Export하기
+IAP Catalog 윈도우 에서 App Store Export > Cloud JSON을 선택하여 Product Catalog를 Export 합니다.
 (이 JSON 파일은 나중에 5번 대시보드 설정시 사용됩니다)
 
 ![](https://docs.unity3d.com/uploads/Main/ExportCatalogJSON.png)
