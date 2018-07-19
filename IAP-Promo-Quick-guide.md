@@ -17,7 +17,7 @@ builder.AddProduct(product_elite, ProductType.Subscription);
 IAP Promo를 사용하기 위해서는 에디터에서 IAP Catalog를 JSON 형식으로 expert해야 해서 다음과 같이 코드를 수정해 주세요
 1. 유니티 에디터에서 Window > UnityIAP > IAP Catalog 를 선택 하여 IAP Catalog를 엽니다.
 2. Products정보를 IAP Catalog에 복사 붙여 넣기 합니다.(Name,Product ID,Type,Price)
-2. Purchasing script에서 builder.AddProduct() 코드를 지우거나 주석 처리 합니다.
+2. 기존에 구현한 Purchasing script에서 builder.AddProduct() 코드를 지우거나 주석 처리 합니다.
 3. 하기 코드를 initializing IAP하기 전에 호출하여 Product list를 IAP Catalog에서 불러올수 있도록 합니다.
 ```
 StandardPurchasingModule module     = StandardPurchasingModule.Instance();
