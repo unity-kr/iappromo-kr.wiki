@@ -43,6 +43,7 @@ public void ShowPromo()
 }
 ```
 # 5. 대시보드에서 IAPPromo 설정하기
+하기 비디오 가이드를 참고해주세요.
 <a href="http://www.youtube.com/watch?feature=player_embedded&v=n3VdURNS2nk
 " target="_blank"><img src="http://img.youtube.com/vi/n3VdURNS2nk/0.jpg" 
 alt="IMAGE ALT TEXT HERE" width="240" height="180" border="10" /></a>
