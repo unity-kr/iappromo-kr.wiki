@@ -29,6 +29,7 @@ UnityPurchasing.Initialize(this, builder);
 ```
 # 3. Product Catalog를 Expert하기
 IAP Catalog 윈도우 에서 App Store Expert > Cloud JSON을 선택하여 Product Catalog를 expert 합니다.
+(이 JSON 파일은 나중에 5번 대시보드 설정시 사용됩니다)
 ![](https://docs.unity3d.com/uploads/Main/ExportCatalogJSON.png)
 
 # 4. IAPPromo를 보여주기 위해 코드 수정하기
