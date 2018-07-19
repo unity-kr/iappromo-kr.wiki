@@ -63,6 +63,8 @@ alt="IMAGE ALT TEXT HERE" width="240" height="180" border="10" /></a>
 
 # 7. 기타 문의 사항(모두 한국어 문의 가능 합니다)
 유니티 공식 서포트 이메일 : support@unity3d.com
+
 한국 유니티애즈 서포트 이메일 : unityads.kr@unity3d.com
+
 메일제목에 [IAPPromo]로 태그해주시면 감사하겠습니다.
 
