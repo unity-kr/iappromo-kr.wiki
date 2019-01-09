@@ -58,8 +58,10 @@ public void ShowPromo()
 " target="_blank"><img src="http://img.youtube.com/vi/n3VdURNS2nk/0.jpg" 
 alt="IMAGE ALT TEXT HERE" width="240" height="180" border="10" /></a>
 
-# 6. 참고 가이드 (영문)
-[https://docs.unity3d.com/Manual/IAPPromo.html](https://docs.unity3d.com/Manual/IAPPromo.html)
+# 6. 참고 가이드
+* 영문 가이드 : [https://docs.unity3d.com/Manual/IAPPromo.html](https://docs.unity3d.com/Manual/IAPPromo.html)
+* 국문 가이드 : [https://docs.unity3d.com/kr/current/Manual/IAPPromo.html](https://docs.unity3d.com/kr/current/Manual/IAPPromo.html)
+
 
 # 7. 기타 문의 사항
 모두 한국어 문의 가능 합니다.
